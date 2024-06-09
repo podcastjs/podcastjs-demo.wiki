@@ -5,3 +5,5 @@
 ![image](https://github.com/podcastjs/podcastjs-demo/assets/3322836/473030ef-e39b-4a89-8858-96338eabe674)
 
 ![image](https://github.com/podcastjs/podcastjs-demo/assets/3322836/23280b28-2dbc-487e-ac0a-3fa59eb0bb1e)
+
+![home](https://github.com/podcastjs/podcastjs-demo/assets/3322836/d8cc4077-c908-478b-bccd-327342a12698)
